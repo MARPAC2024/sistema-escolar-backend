@@ -57,3 +57,10 @@ sistema_fcc_api/migrations
 # Upload data
 /uploadData
 .DS_Store
+
+
+# Environment variables
+.env
+
+# Django settings
+my.cnf
